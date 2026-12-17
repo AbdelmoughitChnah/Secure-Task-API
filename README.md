@@ -45,8 +45,8 @@ Register and log in using JSON such as `{"email":"student@example.com","password
 
 ## Tests
 
-The integration test checks authentication requirements, registration, login, validation, task CRUD and isolation between accounts. Run `mvn test` before showcasing the project.
+The integration test checks authentication requirements, registration, login, validation, task CRUD and isolation between accounts. Run `mvn test` before showcasing the project. [View CI results](https://github.com/AbdelmoughitChnah/Secure-Task-API/actions).
 
 ## Status and roadmap
 
-Initial educational implementation, generated with AI assistance and intended for hands-on review and extension. Build and runtime verification are still required. Next steps: rate limiting, database migrations, pagination, OpenAPI, refresh-token policy and PostgreSQL integration tests. Not production-ready.
+Initial educational implementation, generated with AI assistance and intended for hands-on review and extension. The initial GitHub Actions Maven build and integration test run passed. Production deployment and PostgreSQL integration are not yet verified. Next steps: rate limiting, database migrations, pagination, OpenAPI, refresh-token policy and PostgreSQL integration tests. Not production-ready.
